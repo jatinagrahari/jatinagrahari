@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on - CRM systems, workflow automations, and backend web applications.<br>👯 I’m looking to collaborate on - Backend applications, automation tools, and MERN stack projects.<br>🤝 I’m looking for help with - Scalable backend architecture and advanced system design.<br>🌱 I’m currently learning - Backend scalability, automation workflows, and production-level system design.<br>💬 Ask me about - Node.js, Express.js, MongoDB, REST APIs, CRM workflows, and automation systems.<br>⚡ Fun fact - I enjoy building systems that automate repetitive business workflows.
+🔭 I’m currently working on - Personal projects with React, Node.js, and modern web technologies.<br>👯 I’m looking to collaborate on - Open-source projects, full-stack applications, and developer tools.<br>🤝 I’m looking for help with - Backend architecture, performance optimization, and scalable application design.<br>🌱 I’m currently learning - TypeScript, Next.js, backend development, and system design.<br>💬 Ask me about - React, JavaScript, frontend development, REST APIs, and web application architecture.<br>⚡ Fun fact -  I enjoy building projects from scratch and refining every small detail until it feels just right.
 
 
 # 💻 Tech Stack:
